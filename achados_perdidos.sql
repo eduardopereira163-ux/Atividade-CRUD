@@ -13,8 +13,8 @@ use achados_perdidos;
  
  -- Inserindo registro iniciais para testar a leitura (Read)
  insert into itens (titulo, descricao, local_encontrado, data_encontro)values 
- ('Garrafa Térmica Azul', 'Marca Stanley com adesivo de foquete','Quadra Esportes', '2026-11-20'),
- ('Caderno de Cálculo','Capa preta, espiral, sem nome','Laboratotio 03','2026-11-21'),
+ ('Garrafa Térmica Azul', 'Marca Stanley com adesivo De foquete','Quadra Esportes', '2026-11-20'),
+ ('Caderno De Cálculo','Capa preta, espiral, sem nome','Laboratotio 03','2026-11-21'),
  ('Casaco Moletom Cinza','Tamanho M, encontrado na cadeira','Auditório','2026-11-22');
 
   
